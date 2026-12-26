@@ -1,3 +1,5 @@
+// build trigger
+
 const enc = new TextEncoder();
 
 async function hmac(key, data) {
